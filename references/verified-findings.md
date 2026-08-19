@@ -10,7 +10,7 @@
 
 ## 1. Reproduced installer behavior
 
-Independent implementations in an Android client and a desktop common library perform the same common-DAB header bind: slot-derived code, encrypted book token, and device-derived token. The bundled code reproduces this behavior and validates both tokens.
+The primary Android reference is Xiaodaren/XDR QPen 1.2.7 (`cn.deepcs.java.android.maiya.phone`). Independent implementations in that Android client and a desktop common library perform the same common-DAB header bind: slot-derived code, encrypted book token, and device-derived token. The bundled code reproduces this behavior and validates both tokens.
 
 ## 2. Direct-cover behavior
 

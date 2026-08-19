@@ -1,4 +1,4 @@
 interface:
-  display_name: "Talking Pen Toolkit"
-  short_description: "Diagnose and convert DAB/DAS/DAR/BNF packages"
-  default_prompt: "Use $talking-pen-toolkit to inspect this talking pen and safely bind or convert its package."
+  display_name: "Xiaodaren Talking Pen Toolkit"
+  short_description: "Maintain Xiaodaren DAB/DAS/DAR/BNF packages"
+  default_prompt: "Use $talking-pen-toolkit to inspect this Xiaodaren pen and bind, convert, install, or verify its package."

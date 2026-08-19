@@ -21,7 +21,7 @@ Success at one layer says nothing conclusive about later layers.
 
 ## 2. Why visible labels are unsafe
 
-A printed `005` is a vendor-local catalog number. In this DAB toolchain, smart label 005 maps to decimal `65235`, while ordinary label 005 maps to `56005`. Another ecosystem may assign a different raw number or control class to its own `005`.
+A printed `005` is a vendor-local catalog number. In the reproduced Xiaodaren route formulas, smart label 005 maps to decimal `65235`, while ordinary label 005 maps to `56005`. Another ecosystem, including a Beiling sticker set, may assign a different raw number or control class to its own `005`.
 
 Therefore, never build a candidate from the visible label alone. A pen speaking a prompt when a foreign sticker is tapped shows that some optical value was decoded; it does not establish numeric equivalence with the local label.
 

@@ -1,11 +1,11 @@
 ---
 name: talking-pen-toolkit
-description: Diagnose, bind, convert, install, and verify OID talking-pen packages and removable-storage layouts. Use for DAB, DAS, DAR, or BNF files; PRODUCT.INI and USER/CUSTOM devices; cover/book/content OID routing; device and book tokens; direct, smart, or ordinary installation modes; cross-brand sticker compatibility; missing-file or select-textbook prompts; and read-only route or content-code overlap audits.
+description: Diagnose, bind, convert, install, and verify Xiaodaren/XDR QPen packages and removable-storage layouts by reproducing the Maiya Android client workflow. Use for DAB, DAS, DAR, or BNF files; PRODUCT.INI and USER/CUSTOM devices; cover/book/content OID routing; device and book tokens; direct, smart, or ordinary installation modes; Xiaodaren share-code downloads; cross-brand sticker checks; missing-file or select-textbook prompts; and read-only route or content-code overlap audits.
 ---
 
-# Talking Pen Toolkit
+# Xiaodaren Talking Pen Toolkit
 
-Operate on evidence from the mounted device and package. Keep the source package immutable, separate optical OID compatibility from logical routing, and validate every device write.
+Treat the Xiaodaren/XDR QPen Android 1.2.7 client as the primary implementation reference. Operate on evidence from the mounted device and package, keep the source package immutable, separate optical OID compatibility from logical routing, and validate every device write. Treat other brands as comparison data unless their raw OID and container semantics are independently verified.
 
 ## Load the relevant reference
 
@@ -14,6 +14,7 @@ Operate on evidence from the mounted device and package. Keep the source package
 - Read [bnf-routing.md](references/bnf-routing.md) for BNF inspection and registration limits.
 - Read [cross-brand-oid.md](references/cross-brand-oid.md) whenever a sticker or book comes from another ecosystem.
 - Read [verified-findings.md](references/verified-findings.md) before changing an algorithm or interpreting an apparent client bug.
+- Read [share-code-roadmap.md](references/share-code-roadmap.md) when implementing Xiaodaren share-code resolution or one-command download and install.
 
 ## Follow the safe workflow
 
