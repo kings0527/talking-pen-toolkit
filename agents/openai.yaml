@@ -1,0 +1,4 @@
+interface:
+  display_name: "Talking Pen Toolkit"
+  short_description: "Diagnose and convert DAB/DAS/DAR/BNF packages"
+  default_prompt: "Use $talking-pen-toolkit to inspect this talking pen and safely bind or convert its package."
