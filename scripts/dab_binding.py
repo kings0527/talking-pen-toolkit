@@ -53,13 +53,19 @@ class DeclaredRoute:
     slot: int
 
 
+def _is_common_dab(header: bytes) -> bool:
+    # Title-first packages (e.g. ordinary DAR shipped as .dab) carry no "deb"
+    # magic but share the version-2 header layout.
+    return header.startswith(b"deb") or header[0x154:0x155] == b"\x02"
+
+
 def read_header(path: Path, size: int = HEADER_SIZE) -> bytes:
     path = path.expanduser().resolve()
     with path.open("rb") as stream:
         header = stream.read(size)
     if len(header) < size:
         raise BindingError(f"Package header is shorter than 0x{size:X}: {path}")
-    if not header.startswith(b"deb"):
+    if not _is_common_dab(header):
         raise BindingError(f"Common DAB binder expects deb magic: {path}")
     return header
 
@@ -169,7 +175,7 @@ def build_bound_header(
 
     if len(original) < HEADER_SIZE:
         raise BindingError(f"Header needs at least 0x{HEADER_SIZE:X} bytes")
-    if not original.startswith(b"deb"):
+    if not _is_common_dab(original):
         raise BindingError("Common DAB binder expects deb magic")
     if kind not in {"das", "dar"}:
         raise BindingError("Binding kind must be das or dar")
